@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #06130e;
+  background-image: radial-gradient(
+    ellipse 70% 55% at 50% 0%,
+    rgba(16, 201, 129, 0.14),
+    transparent 70%
+  );
+  color: #f4faf7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  min-height: 100vh;
+  padding: 24px;
+  font-family: "Inter", system-ui, sans-serif;
+  text-align: center;
+}
+
+br {
+  display: none;
+}
+
+h3 {
+  color: #f4faf7;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: clamp(1.25rem, 4vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+button {
+  padding: 13px 28px;
+  border: 1px solid rgba(16, 201, 129, 0.55);
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(180deg, #10c981 0%, #087a50 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 10px 26px -10px rgba(16, 201, 129, 0.55);
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.36),
+    0 14px 32px -10px rgba(16, 201, 129, 0.7);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+div {
+  height: 220px;
+  width: min(420px, 100%);
+  border-radius: 16px;
+  border: 1px solid rgba(167, 243, 208, 0.17);
+  background-color: #0f231b;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 20px 44px -22px rgba(0, 0, 0, 0.72);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  transition: background-color 0.3s ease;
+}
