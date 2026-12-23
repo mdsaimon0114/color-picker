@@ -2,7 +2,7 @@
 
 A minimal random RGB color generator built with vanilla HTML, CSS, and JavaScript.
 
-**Live Demo:** https://mdsaimon0114.github.io/color-picker/ *(available after enabling GitHub Pages)*
+**Live Demo:** https://mdsaimon0114.github.io/color-picker/
 
 ## What It Does
 
